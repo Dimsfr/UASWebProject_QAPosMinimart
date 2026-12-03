@@ -1,0 +1,12 @@
+{
+  "name": "uas-code-review-pos-minimart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PowerPoint generator for the POS Minimart code review presentation",
+  "scripts": {
+    "build": "node generate_presentation.js"
+  },
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
